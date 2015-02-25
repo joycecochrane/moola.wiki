@@ -14,13 +14,17 @@
 # Profile
 - name
 - email
-- username
 - picture
 
 # Settings
 - color palette
-- category list - editing options, few default categories -> 
-- optional subcategories list
+  - pastels
+  - blues
+  - greens
+- [Category List](https://github.com/joycengu/moola/wiki/Categories)
+  - editing options, default categories
+- optional subcategories
+  - default subcategories
 
 
 #Future Features
@@ -32,4 +36,6 @@
 - searching names
 - filter: by category
 - recurring expense items
+- themes
+
 
